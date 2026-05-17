@@ -1,0 +1,1 @@
+import{r as i}from"./react-vendor-CtR5vQPY.js";function n({timeout:t=2e3}){const[r,o]=i.useState(!1);return{isCopied:r,copyToClipboard:e=>{typeof window>"u"||!navigator.clipboard?.writeText||e&&navigator.clipboard.writeText(e).then(()=>{o(!0),setTimeout(()=>{o(!1)},t)})}}}export{n as u};

@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-muted: var(--muted-bg);
+  --color-muted-foreground: var(--muted-fg);
+  --color-border: var(--border-color);
+  --color-accent: var(--accent-bg);
+  --color-accent-foreground: var(--accent-fg);
+  --color-card: var(--card-bg);
+  --color-card-foreground: var(--card-fg);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-fg);
+  --color-sidebar-border: var(--sidebar-border-color);
+  --color-sidebar-foreground: var(--sidebar-fg);
+  --color-sidebar-accent: var(--sidebar-accent-bg);
+
+  --radius: 0;
+  --sidebar-width: 16rem;
+  --sidebar-width-icon: 3rem;
+
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg: #ffffff;
+  --fg: #0a0a0a;
+  --muted-bg: hsl(240 4.8% 95.9%);
+  --muted-fg: hsl(240 3.8% 46.1%);
+  --border-color: hsl(240 5.9% 90%);
+  --accent-bg: hsl(240 4.8% 95.9%);
+  --accent-fg: hsl(240 5.9% 10%);
+  --card-bg: #ffffff;
+  --card-fg: #0a0a0a;
+  --primary: #171717;
+  --primary-fg: #fafafa;
+  --sidebar-border-color: hsl(240 5.9% 90%);
+  --sidebar-fg: hsl(240 5.3% 26.1%);
+  --sidebar-accent-bg: hsl(240 4.8% 95.9%);
+}
+
+.dark {
+  --bg: #000000;
+  --fg: #fafafa;
+  --muted-bg: hsl(240 3.7% 15.9%);
+  --muted-fg: hsl(240 5% 64.9%);
+  --border-color: hsl(240 3.7% 15.9%);
+  --accent-bg: hsl(240 3.7% 15.9%);
+  --accent-fg: hsl(0 0% 98%);
+  --card-bg: hsl(240 5.9% 6%);
+  --card-fg: #fafafa;
+  --primary: #fafafa;
+  --primary-fg: #171717;
+  --sidebar-border-color: hsl(240 3.7% 15.9%);
+  --sidebar-fg: hsl(240 4.8% 95.9%);
+  --sidebar-accent-bg: hsl(240 3.7% 15.9%);
+}
+
+@layer base {
+  * {
+    border-color: var(--border-color);
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(240 3.7% 25%);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(240 3.7% 35%);
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}

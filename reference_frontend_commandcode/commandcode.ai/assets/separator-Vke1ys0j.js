@@ -1,0 +1,1 @@
+import{j as r}from"./query-vendor-CJS-zuH0.js";function o(){return r.jsx("div",{className:"h-[100px] flex justify-center items-center border-t border-b w-full border-border",children:r.jsx("div",{className:"h-[100px] w-[90vw] md:w-[80vw] max-w-[1189px] border-l border-r border-border custom-dashed"})})}export{o as S};

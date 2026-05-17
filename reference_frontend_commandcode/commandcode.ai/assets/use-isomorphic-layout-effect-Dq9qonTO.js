@@ -1,0 +1,1 @@
+import{r as e}from"./react-vendor-CtR5vQPY.js";function u(){const[n,o]=e.useState(!1);return e.useEffect(()=>{const t=window.matchMedia("(prefers-reduced-motion: reduce)");o(t.matches);const s=r=>{o(r.matches)};return t.addEventListener("change",s),()=>t.removeEventListener("change",s)},[]),n}const a=typeof window<"u"?e.useLayoutEffect:e.useEffect;export{a,u};
